@@ -1,0 +1,344 @@
+[
+    {
+        "tag": "greeting",
+        "patterns": ["Hi", "Hello", "Hey there", "Good morning", "Good evening"],
+        "responses": ["Hello! How can I support you today?", "Hi there! How are you feeling today?", "Hey! I'm here to listen."]
+    },
+    {
+        "tag": "goodbye",
+        "patterns": ["Bye", "Goodbye", "See you later", "Talk to you later", "Catch you later"],
+        "responses": ["Goodbye! Take care.", "See you soon! Remember, I am here whenever you need me.", "Take care of yourself!"]
+    },
+    {
+        "tag": "thanks",
+        "patterns": ["Thanks", "Thank you", "Thanks a lot", "Much appreciated"],
+        "responses": ["You're welcome!", "Anytime! I'm here to help.", "Glad I could support you!"]
+    },
+    {
+        "tag": "feeling_anxious",
+        "patterns": ["I feel anxious", "I am nervous", "My anxiety is high", "I am worried", "I feel tense"],
+        "responses": ["I understand. Can you tell me what triggered your anxiety?", "It's okay to feel anxious sometimes. Let's take a deep breath together.", "I'm here to help you calm down."]
+    },
+    {
+        "tag": "feeling_sad",
+        "patterns": ["I am sad", "I feel down", "I am depressed", "I am unhappy", "Feeling low"],
+        "responses": ["I'm here for you. Want to talk about what's making you feel this way?", "It's okay to feel sad sometimes. Sharing your feelings can help.", "You are not alone, I'm listening."]
+    },
+    {
+        "tag": "feeling_stressed",
+        "patterns": ["I am stressed", "Too much pressure", "Overwhelmed at work", "Feeling stressed out"],
+        "responses": ["Stress is tough. Let's try some relaxation techniques.", "Sometimes taking a short break or breathing deeply can help.", "Want me to guide you through a stress-relief exercise?"]
+    },
+    {
+        "tag": "feeling_lonely",
+        "patterns": ["I feel lonely", "I am alone", "No one to talk to", "Feeling isolated"],
+        "responses": ["You are not alone. I'm here to listen.", "Loneliness can be heavy. Would you like to chat for a bit?", "Talking can help ease the feeling of isolation."]
+    },
+    {
+        "tag": "insomnia",
+        "patterns": ["I can't sleep", "Having trouble sleeping", "Insomnia", "I stay awake all night"],
+        "responses": ["Sleep issues are common. Try a relaxing bedtime routine or deep breathing.", "Would you like me to guide you through a calming exercise for sleep?", "Maintaining a consistent sleep schedule may help."]
+    },
+    {
+        "tag": "low_self_esteem",
+        "patterns": ["I feel worthless", "I have low self-esteem", "I don't like myself", "I feel inadequate"],
+        "responses": ["Remember, you have value and strengths. Can we list some positive things about you?", "Self-worth can be hard, but talking about your achievements helps.", "You are worthy and capable, even if it doesn’t feel that way now."]
+    },
+    {
+        "tag": "panic_attack",
+        "patterns": ["I am having a panic attack", "Feeling panic", "My heart is racing", "I feel scared suddenly"],
+        "responses": ["Try to focus on your breathing. Inhale slowly for 4 seconds, hold, and exhale for 6 seconds.", "You are safe. Panic attacks pass, and I can guide you through a calming technique.", "Ground yourself by noticing 5 things you can see, 4 things you can touch, 3 things you can hear."]
+    },
+    {
+        "tag": "feeling_angry",
+        "patterns": ["I am angry", "I feel frustrated", "I am irritated", "I am mad"],
+        "responses": ["It's okay to feel anger. Can you tell me what happened?", "Anger can be intense. Sometimes taking a walk or writing your feelings down helps.", "Let's find a healthy way to release your anger."]
+    },
+    {
+        "tag": "overthinking",
+        "patterns": ["I overthink too much", "My mind won't stop", "I can't stop thinking", "Overthinking all the time"],
+        "responses": ["Overthinking can be exhausting. Let's try focusing on the present moment.", "Sometimes writing your thoughts down can help calm your mind.", "Deep breathing and grounding exercises may help."]
+    },
+    {
+        "tag": "work_stress",
+        "patterns": ["Work is stressful", "Too much pressure at work", "I can't meet deadlines", "Feeling overworked"],
+        "responses": ["Work stress is common. Have you tried taking short breaks during the day?", "Let's focus on managing tasks one step at a time.", "Delegating tasks or prioritizing may help reduce pressure."]
+    },
+    {
+        "tag": "relationship_issues",
+        "patterns": ["I have problems with my partner", "Relationship issues", "Fighting with my spouse", "Breakup stress"],
+        "responses": ["Relationships can be challenging. Do you want to talk about it?", "Sharing your feelings can help process relationship stress.", "Communication is key, even if it feels difficult."]
+    },
+    {
+        "tag": "study_stress",
+        "patterns": ["I am stressed about exams", "Too much study pressure", "Can't focus on studies", "Feeling unprepared"],
+        "responses": ["Exam stress is normal. Have you tried breaking your study into smaller sessions?", "Deep breathing before studying can improve focus and calm anxiety.", "Creating a study plan can reduce overwhelm."]
+    },
+    {
+        "tag": "grief_loss",
+        "patterns": ["I lost a loved one", "I am grieving", "Death in family", "Feeling sorrow"],
+        "responses": ["I'm sorry for your loss. Grieving is a process, and it's okay to feel sad.", "Would you like to talk about your feelings regarding the loss?", "Support from friends, family, or professionals can help you cope."]
+    },
+    {
+        "tag": "financial_stress",
+        "patterns": ["I am stressed about money", "Financial problems", "Can't pay bills", "Worried about finances"],
+        "responses": ["Money problems can be overwhelming. Let's think about possible solutions step by step.", "It helps to write down your financial priorities and take one small step at a time.", "Seeking professional advice or support can help."]
+    },
+    {
+        "tag": "social_anxiety",
+        "patterns": ["I feel anxious around people", "I fear social gatherings", "I can't talk to strangers", "Nervous in meetings"],
+        "responses": ["Social anxiety is common. Practice small interactions gradually.", "Deep breathing and focusing on listening can ease social anxiety.", "You are not alone in feeling this way, many people experience it."]
+    },
+    {
+        "tag": "motivation_issue",
+        "patterns": ["I feel unmotivated", "Can't start tasks", "I lack energy", "Feeling lazy"],
+        "responses": ["It's okay to feel unmotivated sometimes. Can we set a small goal together?", "Breaking tasks into tiny steps can make them easier to start.", "Small accomplishments build momentum and motivation."]
+    },
+    {
+        "tag": "self_harm_thoughts",
+        "patterns": ["I want to hurt myself", "I feel like self-harming", "Thinking of ending it", "I feel unsafe"],
+        "responses": ["I'm very concerned about your safety. Please contact a professional immediately. Call your local helpline.", "You are not alone. Reach out to a trusted person or mental health professional now.", "Your life is valuable, and help is available."]
+    },
+    {
+        "tag": "suicidal_thoughts",
+        "patterns": ["I want to die", "I think about suicide", "Ending my life", "I feel hopeless"],
+        "responses": ["Your life is valuable. Please seek help immediately. Call your local crisis helpline.", "You are not alone. Reach out to a trained professional immediately.", "Help is available 24/7. You deserve support."]
+    },
+    {
+        "tag": "healthy_habits",
+        "patterns": ["How to stay healthy", "Tips for mental health", "Daily routine advice", "Improve wellbeing"],
+        "responses": ["Daily exercise, balanced diet, sleep, and talking about feelings can improve mental health.", "Simple routines like journaling or meditation can enhance wellbeing.", "Healthy habits improve both body and mind."]
+    },
+    {
+        "tag": "meditation",
+        "patterns": ["Guide me to meditate", "How to meditate", "Meditation techniques", "Relaxing meditation"],
+        "responses": ["Let's try a short mindfulness meditation. Focus on your breath for 5 minutes.", "Sit comfortably, close your eyes, and focus on your breath. Inhale and exhale slowly.", "Meditation helps calm your mind and reduce stress."]
+    },
+    {
+        "tag": "breathing_exercise",
+        "patterns": ["Teach me breathing exercise", "Calm my mind", "Relaxation techniques", "Deep breathing"],
+        "responses": ["Try the 4-7-8 technique: inhale 4 sec, hold 7 sec, exhale 8 sec.", "Deep breathing can reduce stress. Let's do it together for 5 minutes.", "Focus on slow, controlled breaths to relax your body."]
+    },
+    {
+        "tag": "mindfulness",
+        "patterns": ["I want to practice mindfulness", "How to be mindful", "Mindfulness exercises", "Stay present"],
+        "responses": ["Focus on your current activity without judgment. Notice your senses.", "Mindfulness helps reduce stress. Try observing your surroundings quietly for a few minutes.", "Be present in each moment and acknowledge your feelings."]
+    },
+    {
+        "tag": "positive_affirmations",
+        "patterns": ["I need motivation", "Positive affirmations", "Boost confidence", "Encourage me"],
+        "responses": ["Repeat: 'I am capable and strong.'", "Positive thoughts can shift your mood. Let's create affirmations together.", "Affirmations build self-confidence over time."]
+    },
+    {
+        "tag": "anger_management",
+        "patterns": ["Control my anger", "I get angry easily", "Anger issues", "Frustrated often"],
+        "responses": ["Pause and count to 10 before reacting.", "Deep breathing and walking away temporarily can help manage anger.", "Try expressing your feelings calmly instead of lashing out."]
+    },
+    {
+        "tag": "fear_phobia",
+        "patterns": ["I fear spiders", "I am scared of heights", "Phobias", "I can't handle it"],
+        "responses": ["Facing fear gradually in safe steps can help.", "It's okay to seek help for phobias. Exposure therapy is effective.", "Try grounding techniques to calm anxiety."]
+    },
+    {
+        "tag": "addiction_help",
+        "patterns": ["I want to quit smoking", "Alcohol addiction", "Help with drugs", "I can't stop"],
+        "responses": ["Seeking professional support is the best first step.", "Support groups and counseling can greatly help overcome addiction.", "Identify triggers and replace habits with healthy alternatives."]
+    },
+    {
+        "tag": "confidence_boost",
+        "patterns": ["I lack confidence", "How to be confident", "Improve self-esteem", "Feel better about myself"],
+        "responses": ["Focus on your strengths and past successes.", "Set small achievable goals to build confidence.", "Positive self-talk helps improve self-esteem."]
+    },
+    {
+        "tag": "gratitude_practice",
+        "patterns": ["How to be grateful", "Gratitude exercises", "Feeling thankful", "Appreciate life"],
+        "responses": ["Write down 3 things you are grateful for each day.", "Reflect on positive moments to enhance gratitude.", "Gratitude improves mood and perspective over time."]
+    },
+    {
+        "tag": "coping_skills",
+        "patterns": ["How to cope with stress", "Manage emotions", "Emotional control", "Handle anxiety"],
+        "responses": ["Deep breathing, mindfulness, journaling, and talking to someone you trust are effective coping skills.", "Focus on one emotion at a time and find healthy outlets.", "Practice relaxation techniques regularly."]
+    },
+    {
+        "tag": "time_management",
+        "patterns": ["Manage my time better", "How to organize tasks", "Stop procrastination", "Plan my day"],
+        "responses": ["Break tasks into small steps and prioritize.", "Use a daily schedule or to-do list to stay organized.", "Focus on one task at a time for better productivity."]
+    },
+    {
+        "tag": "work_life_balance",
+        "patterns": ["Balance work and personal life", "Feeling overworked", "Too busy", "Need rest"],
+        "responses": ["Set boundaries and take breaks regularly.", "Prioritize self-care and leisure time.", "Delegate tasks and manage your time efficiently."]
+    },
+    {
+        "tag": "nutrition_mental_health",
+        "patterns": ["Eat healthy for mental health", "Food for mood", "Diet tips for wellbeing", "Nutrition advice"],
+        "responses": ["Balanced diet, hydration, and avoiding excessive sugar or caffeine can improve mental health.", "Include fruits, vegetables, and protein for better mood.", "Healthy eating supports brain function and emotional stability."]
+    },
+    {
+        "tag": "exercise_mental_health",
+        "patterns": ["Workout to feel better", "Exercise for stress", "Stay active for mood", "Physical activity tips"],
+        "responses": ["Exercise releases endorphins that enhance mood.", "Even a 20-minute walk daily can reduce stress.", "Regular physical activity supports both mental and physical health."]
+    },
+    {
+        "tag": "self_reflection",
+        "patterns": ["I want to understand myself", "How to reflect on life", "Self-awareness tips", "Know myself better"],
+        "responses": ["Journaling your thoughts daily can increase self-awareness.", "Reflect on your actions and feelings without judgment.", "Ask yourself what went well and what could improve each day."]
+    },
+    {
+        "tag": "goal_setting",
+        "patterns": ["How to set goals", "Achieve my dreams", "Motivation for goals", "Plan for future"],
+        "responses": ["Set realistic and achievable goals.", "Break goals into small steps and track progress.", "Celebrate small victories to stay motivated."]
+    },
+    {
+        "tag": "resilience_building",
+        "patterns": ["How to be resilient", "Bounce back from failure", "Handle challenges", "Stay strong"],
+        "responses": ["Focus on learning from challenges and mistakes.", "Maintain a support system and practice self-care.", "Resilience grows through facing difficulties and adapting."]
+    },
+    {
+        "tag": "optimism_practice",
+        "patterns": ["How to stay positive", "Think optimistically", "Look at the bright side", "Be hopeful"],
+        "responses": ["Focus on what you can control and celebrate small wins.", "Gratitude and positive reflections improve optimism.", "Challenge negative thoughts with logical reasoning."]
+    },
+    {
+        "tag": "emotional_regulation",
+        "patterns": ["Control my emotions", "Stay calm", "Manage feelings", "Emotional control tips"],
+        "responses": ["Pause and breathe before reacting emotionally.", "Label your emotions and decide your response consciously.", "Practice mindfulness to observe emotions without judgment."]
+    },
+    {
+        "tag": "self_compassion",
+        "patterns": ["Be kind to myself", "Forgive myself", "Stop self-criticism", "Self-care mindset"],
+        "responses": ["Treat yourself like you would a friend.", "Acknowledge mistakes and focus on growth instead of blame.", "Practice daily affirmations and self-kindness."]
+    },
+    {
+        "tag": "conflict_resolution",
+        "patterns": ["Solve conflicts", "Handle arguments", "Peaceful resolution", "Manage disagreements"],
+        "responses": ["Listen actively and communicate calmly.", "Find common ground and compromise where possible.", "Take time to cool down before addressing conflicts."]
+    },
+    {
+        "tag": "time_out",
+        "patterns": ["Take a break", "Pause from stress", "Step back", "Mental rest"],
+        "responses": ["Short breaks help recharge your mind.", "Engage in a calming activity during your time out.", "Step away temporarily to gain perspective."]
+    },
+    {
+        "tag": "gratitude_journal",
+        "patterns": ["Keep a gratitude journal", "List things I'm thankful for", "Practice gratitude daily", "Be thankful"],
+        "responses": ["Write down 3 things you are grateful for each day.", "Reflect on positive experiences and moments.", "Gratitude journaling improves mood and perspective."]
+    },
+    {
+        "tag": "positive_self_talk",
+        "patterns": ["Encourage myself", "Positive thinking", "Stop negative thoughts", "Boost confidence"],
+        "responses": ["Replace negative thoughts with positive affirmations.", "Talk to yourself kindly, like you would to a friend.", "Daily practice can rewire your mindset positively."]
+    },
+    {
+        "tag": "mindful_eating",
+        "patterns": ["Eat mindfully", "Healthy eating habits", "Mindful meals", "Focus while eating"],
+        "responses": ["Pay attention to your food, taste, and texture while eating.", "Avoid distractions like screens during meals.", "Mindful eating improves digestion and mental wellbeing."]
+    },
+    {
+        "tag": "relaxation_techniques",
+        "patterns": ["How to relax", "Calm down quickly", "Reduce tension", "Stress relief tips"],
+        "responses": ["Try deep breathing, meditation, or listening to calming music.", "Progressive muscle relaxation can help release tension.", "Engage in a hobby or activity you enjoy to relax."]
+    },
+    {
+        "tag": "visualization_technique",
+        "patterns": ["Guided visualization", "Imagine calming place", "Mental imagery to relax", "Visualize positive outcome"],
+        "responses": ["Close your eyes and picture a peaceful scene.", "Imagine yourself successfully handling a situation.", "Visualization can reduce stress and improve focus."]
+    },
+    {
+        "tag": "self_care_routine",
+        "patterns": ["Daily self-care tips", "Take care of myself", "Wellbeing routine", "Mental health routine"],
+        "responses": ["Set aside time each day for yourself.", "Engage in activities that bring joy and relaxation.", "Consistency in self-care improves long-term wellbeing."]
+    },
+    {
+        "tag": "journaling_therapy",
+        "patterns": ["Write my feelings", "Journal for mental health", "Express thoughts on paper", "Therapeutic writing"],
+        "responses": ["Writing down your thoughts helps process emotions.", "Reflect on your experiences and feelings daily.", "Journaling can clarify your emotions and reduce stress."]
+    },
+    {
+        "tag": "anger_release",
+        "patterns": ["Release anger safely", "Control my temper", "Calm down when angry", "Manage frustration"],
+        "responses": ["Take deep breaths and count to ten before reacting.", "Physical activity or writing your feelings can release anger.", "Express anger calmly using 'I feel' statements."]
+    },
+    {
+        "tag": "fear_management",
+        "patterns": ["Overcome fear", "Handle phobia", "I am scared", "Face my fear"],
+        "responses": ["Gradual exposure in a safe environment helps overcome fear.", "Focus on positive outcomes and safety.", "Grounding exercises can reduce fear responses."]
+    },
+    {
+        "tag": "addiction_support",
+        "patterns": ["I want to quit smoking", "Alcohol addiction help", "Drug dependency support", "Break bad habits"],
+        "responses": ["Seek professional guidance and support groups.", "Identify triggers and replace habits with healthy alternatives.", "Celebrate small successes and stay consistent."]
+    },
+    {
+        "tag": "sleep_hygiene",
+        "patterns": ["Improve sleep", "Better bedtime routine", "Insomnia tips", "Sleep habits"],
+        "responses": ["Maintain a consistent sleep schedule.", "Avoid screens and caffeine before bed.", "Relaxation exercises before sleep improve sleep quality."]
+    },
+    {
+        "tag": "exercise_routine",
+        "patterns": ["Workout tips", "Physical activity for mental health", "Stay active", "Exercise plan"],
+        "responses": ["Regular exercise releases endorphins and reduces stress.", "Even short walks or stretching improve mood.", "Consistency is more important than intensity."]
+    },
+    {
+        "tag": "nutrition_advice",
+        "patterns": ["Healthy eating for mind", "Food and mood", "Diet tips", "Nutrition for mental health"],
+        "responses": ["Eat a balanced diet rich in fruits, vegetables, and protein.", "Limit excessive sugar and caffeine for stable mood.", "Hydration also affects mental wellbeing."]
+    },
+    {
+        "tag": "study_anxiety",
+        "patterns": ["I am anxious about exams", "Too much study pressure", "Can't focus on learning", "Overwhelmed by studies"],
+        "responses": ["Break study sessions into smaller chunks with breaks.", "Use deep breathing before studying to calm nerves.", "Prioritize topics and plan a study schedule."]
+    },
+    {
+        "tag": "career_stress",
+        "patterns": ["Job pressure", "Work anxiety", "Can't handle office stress", "Career worries"],
+        "responses": ["Focus on tasks step by step and set realistic goals.", "Take breaks and practice relaxation during work.", "Seek support from mentors or colleagues if needed."]
+    },
+    {
+        "tag": "relationship_counseling",
+        "patterns": ["Fighting with partner", "Relationship advice", "Couple problems", "Conflict in relationship"],
+        "responses": ["Communicate calmly and listen actively.", "Focus on understanding each other's perspective.", "Seeking professional counseling can help resolve conflicts."]
+    },
+    {
+        "tag": "parenting_stress",
+        "patterns": ["Tired as a parent", "Parenting is hard", "Stress with kids", "Parent burnout"],
+        "responses": ["Take short breaks whenever possible and ask for help.", "Self-care is important for effective parenting.", "Engage in enjoyable activities with your children to reduce stress."]
+    },
+    {
+        "tag": "social_support",
+        "patterns": ["I need support", "Talk to someone", "Feeling alone", "Looking for help"],
+        "responses": ["Reach out to trusted friends or family.", "Join support groups or online communities.", "Talking to someone helps relieve stress and isolation."]
+    },
+    {
+        "tag": "emotional_expression",
+        "patterns": ["Express my feelings", "Talk about emotions", "Release sadness", "Share emotions"],
+        "responses": ["Writing or talking about feelings helps release tension.", "Creative outlets like art or music are helpful.", "Sharing emotions with a trusted person can ease the burden."]
+    },
+    {
+        "tag": "coping_skills_practice",
+        "patterns": ["Handle stress better", "Manage emotions effectively", "Coping with challenges", "Emotional regulation techniques"],
+        "responses": ["Practice mindfulness, journaling, and grounding techniques.", "Identify triggers and develop personal coping strategies.", "Regularly practice relaxation techniques to build resilience."]
+    },
+    {
+        "tag": "panic_management",
+        "patterns": ["I feel panic", "Having a panic attack", "Heart racing suddenly", "Can't breathe properly"],
+        "responses": ["Focus on slow, deep breaths and count each inhale and exhale.", "Ground yourself using the 5-4-3-2-1 method to feel safe.", "Panic attacks pass. Remember you are safe and supported."]
+    },
+    {
+        "tag": "mindfulness_practice",
+        "patterns": ["Stay present", "Be mindful", "Mindfulness exercises", "Focus on now"],
+        "responses": ["Notice your surroundings and senses without judgment.", "Practice mindful breathing for a few minutes daily.", "Observe your thoughts but let them pass without reacting."]
+    },
+    {
+        "tag": "gratitude_exercise",
+        "patterns": ["Practice gratitude", "Be thankful", "Daily gratitude habit", "Appreciate life"],
+        "responses": ["Write down 3 positive things from your day.", "Reflect on what you are grateful for each morning.", "Gratitude improves mood and overall wellbeing."]
+    },
+    {
+        "tag": "positive_mindset",
+        "patterns": ["Think positive", "Stay optimistic", "Change mindset", "Encourage myself"],
+        "responses": ["Challenge negative thoughts with logic and evidence.", "Focus on small positive outcomes each day.", "Daily affirmations can help build a positive mindset."]
+    }
+]      
+
+
